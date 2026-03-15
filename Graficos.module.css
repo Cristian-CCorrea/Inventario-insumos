@@ -1,0 +1,22 @@
+.page { padding: 2rem; max-width: 900px; }
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; gap: 1rem; }
+.title { font-size: 22px; font-weight: 500; }
+.sub { font-size: 13px; color: var(--text2); margin-top: 3px; }
+.prodSelect { min-width: 220px; align-self: center; }
+
+.metrics { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin-bottom: 1.5rem; }
+.metric { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: 6px; }
+.metricLabel { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text2); }
+.metricValue { font-size: 22px; font-weight: 500; }
+.metricValue small { font-size: 13px; font-weight: 400; color: var(--text2); }
+.red   { color: var(--red)   !important; }
+.amber { color: var(--amber) !important; }
+.green { color: var(--green) !important; }
+
+.chartCard { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1rem; }
+.chartTitle { font-size: 13px; font-weight: 500; color: var(--text2); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 1.25rem; }
+.chartTitleRow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; }
+.legend { display: flex; gap: 12px; font-size: 11px; color: var(--text2); }
+.legend span { display: flex; align-items: center; gap: 5px; }
+.legendDot { width: 10px; height: 3px; border-radius: 2px; display: inline-block; }
+.noData { padding: 2rem; text-align: center; color: var(--text3); font-size: 13px; }

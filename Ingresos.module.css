@@ -1,0 +1,44 @@
+.page { padding: 2rem; max-width: 900px; }
+.header { margin-bottom: 1.5rem; }
+.title { font-size: 22px; font-weight: 500; }
+.sub { font-size: 13px; color: var(--text2); margin-top: 3px; }
+
+.formCard { background: var(--bg2); border: 1px solid var(--border2); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2rem; }
+.formTitle { font-size: 14px; font-weight: 500; margin-bottom: 1.25rem; }
+.formGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 1rem; }
+.span2 { grid-column: span 2; }
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text2); }
+.field input, .field select { width: 100%; }
+.fieldRow { display: flex; align-items: flex-end; gap: 10px; }
+.undLabel { display: flex; flex-direction: column; gap: 2px; padding-bottom: 8px; }
+.undLabel span { font-size: 13px; font-weight: 500; }
+.conv { font-size: 11px; color: var(--text3); }
+
+.preview { font-size: 13px; color: var(--text2); padding: 10px 14px; background: var(--bg3); border-radius: var(--radius-sm); margin-bottom: 1rem; }
+.preview strong { color: var(--text); }
+.previewStock { font-family: 'DM Mono', monospace; font-weight: 500; color: var(--text); }
+.previewArrow { color: var(--text2); }
+.green { color: var(--green); }
+
+.formActions { display: flex; align-items: center; gap: 1rem; justify-content: flex-end; }
+.savedMsg { font-size: 13px; color: var(--green); }
+.btnPrimary { background: var(--green); color: #000; font-weight: 500; padding: 9px 18px; border-radius: var(--radius-sm); font-size: 13px; }
+.btnPrimary:hover { opacity: 0.85; }
+
+.historial { }
+.sectionTitle { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text3); margin-bottom: 0.75rem; }
+.empty { padding: 2rem; text-align: center; color: var(--text3); font-size: 13px; background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); }
+
+.table { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.tableHead { display: grid; grid-template-columns: 120px 2fr 120px 1fr; padding: 10px 1.25rem; background: var(--bg3); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text3); gap: 1rem; }
+.tableRow { display: grid; grid-template-columns: 120px 2fr 120px 1fr; padding: 12px 1.25rem; border-top: 1px solid var(--border); gap: 1rem; align-items: center; }
+.tableRow:hover { background: var(--bg3); }
+
+.fecha { font-size: 12px; color: var(--text2); }
+.prodName { display: block; font-size: 13px; font-weight: 500; }
+.prodCodigo { display: block; font-size: 11px; color: var(--text3); font-family: 'DM Mono', monospace; margin-top: 2px; }
+.cantidad { display: flex; align-items: baseline; gap: 5px; }
+.cantidad .green { font-family: 'DM Mono', monospace; font-size: 15px; font-weight: 500; }
+.unidad { font-size: 11px; color: var(--text3); }
+.nota { font-size: 12px; color: var(--text2); }
